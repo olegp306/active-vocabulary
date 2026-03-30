@@ -1,0 +1,107 @@
+---
+description: Master prompt for this project
+alwaysApply: true
+---
+
+# Master prompt: Active Vocabulary (Expo)
+
+Use this document as the product and technical north star for the **active-vocabulary** app. Implementation should stay close to these goals unless explicitly changed.
+
+## Vision
+
+Build a **personal iPhone vocabulary learning app** using **Expo**, **React Native**, **TypeScript**, and **Expo Router**.
+
+This app is for a **single user** only, not for public release. The goal is to get a **working MVP** on a **real iPhone** as fast as possible through **Expo Go**.
+
+## Main user flow
+
+1. User photographs a page from a physical English book or selects an image from the gallery.
+2. App extracts candidate words and phrases from the page.
+3. User manually confirms what should be added to vocabulary.
+4. App creates vocabulary cards.
+5. App schedules spaced repetition reminders.
+6. User reviews cards by swiping or pressing buttons like **Know / Hard / Don’t know**.
+7. Each card can include up to **5 generated images**, **pronunciation**, **phrase usage**, and a **sentence**.
+
+## Product principles (MVP)
+
+- Prioritize **speed of implementation** and **stability**.
+- Start with **local storage only**.
+- **No** authentication, backend accounts, or cloud sync.
+- **Do not** overengineer architecture.
+- Start with **mocked extraction data** before integrating a real API.
+- **Underlined word detection** from book pages is a **future enhancement**, not required for the first working version.
+
+## Required screens
+
+- Home
+- Import Page
+- Extraction Review
+- Vocabulary
+- Card Details
+- Review Session
+- Settings
+
+## Required card behavior
+
+- Show word or phrase
+- Show pronunciation button
+- Show one primary image, with ability to switch between available images
+- Show translation
+- Show a useful phrase or collocation
+- Show a sentence example
+- Buttons: Know, Hard, Don’t know
+- Button: Image does not fit
+
+## Required review system
+
+- User-configurable intervals in **Settings**
+- **Default intervals:** 40 minutes, 3 hours, 8 hours, 1 day, 3 days, 7 days, 14 days, 30 days
+
+## Required settings
+
+- Edit review intervals
+- Enable or disable notifications
+- Daily reminder time
+- Max generated images per card
+- Enable automatic phrase generation
+
+## Technical requirements
+
+- Expo
+- React Native
+- TypeScript
+- Expo Router
+- Local persistence
+- Local notifications
+- Image picker and camera
+- Text-to-speech
+- Clean modular code
+- Compile-safe implementation
+- Reusable components
+
+## Data entities
+
+- `Book`
+- `ReadingSession`
+- `VocabularyItem`
+- `VocabularyImage`
+- `ReviewHistory`
+- `UserSettings`
+
+## Implementation roadmap (checklist)
+
+Work **step by step**. After each step, summarize what was created and what remains.
+
+1. Propose the folder structure
+2. Define the TypeScript models
+3. Create the navigation and screen skeletons
+4. Implement local storage repositories
+5. Implement mocked extraction flow
+6. Implement review flow
+7. Implement notifications
+8. Implement speech
+9. Implement image handling placeholders
+10. Prepare for real API integration
+
+Prefer **simple, practical** solutions over idealized architecture.
